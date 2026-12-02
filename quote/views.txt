@@ -1,7 +1,7 @@
-# generatedAt=2026-12-02T00:26:23.519Z
+# generatedAt=2026-12-02T01:26:23.529Z
 itick-ai-quant-all-asset-market-data-api-guide	94
 itick-ai-quant-all-asset-stocks-crypto-api	96
-itick-ai-quant-all-asset-us-stocks-hk-stocks-futures	73
+itick-ai-quant-all-asset-us-stocks-hk-stocks-futures	74
 itick-ai-quant-api-automated-trading-strategy-development	59
 itick-ai-quant-api-backtesting-strategy-end-to-end	33
 itick-ai-quant-api-integration-retail	79
