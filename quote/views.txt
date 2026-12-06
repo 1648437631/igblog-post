@@ -1,4 +1,4 @@
-# generatedAt=2026-12-06T17:26:23.581Z
+# generatedAt=2026-12-06T20:02:17.877Z
 itick-ai-quant-all-asset-market-data-api-guide	96
 itick-ai-quant-all-asset-stocks-crypto-api	99
 itick-ai-quant-all-asset-us-stocks-hk-stocks-futures	74
@@ -39,7 +39,7 @@ quant-foundations-concepts	31
 quant-future-trends	74
 quant-hft-intro	25
 quant-live-trading-pitfalls	47
-quant-machine-learning-apps	69
+quant-machine-learning-apps	70
 quant-market-anomaly-adjustment	47
 quant-multi-factor-model	55
 quant-regulation-impact	50
