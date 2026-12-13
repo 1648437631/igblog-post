@@ -1,4 +1,4 @@
-# generatedAt=2026-12-13T07:33:03.615Z
+# generatedAt=2026-12-13T14:18:20.164Z
 itick-ai-quant-all-asset-market-data-api-guide	97
 itick-ai-quant-all-asset-stocks-crypto-api	99
 itick-ai-quant-all-asset-us-stocks-hk-stocks-futures	74
@@ -32,7 +32,7 @@ itick-ai-quant-us-stocks-hk-stocks-api-integration	41
 quant-advanced-backtesting	35
 quant-ai-trading-signal-to-execution-guide	62
 quant-backtesting-evaluation	77
-quant-career-path	90
+quant-career-path	91
 quant-data-cleaning-processing	77
 quant-data-sources-acquisition	74
 quant-foundations-concepts	31
