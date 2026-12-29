@@ -1,4 +1,4 @@
-# generatedAt=2026-12-29T04:26:23.879Z
+# generatedAt=2026-12-29T09:23:19.263Z
 itick-ai-quant-all-asset-market-data-api-guide	102
 itick-ai-quant-all-asset-stocks-crypto-api	104
 itick-ai-quant-all-asset-us-stocks-hk-stocks-futures	75
@@ -43,7 +43,7 @@ quant-machine-learning-apps	75
 quant-market-anomaly-adjustment	47
 quant-multi-factor-model	59
 quant-regulation-impact	52
-quant-resources-sharing	37
+quant-resources-sharing	38
 quant-risk-management-fundamentals	76
 quant-strategy-development-lifecycle	95
 quant-strategy-optimization-techniques	77
